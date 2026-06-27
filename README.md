@@ -2,13 +2,13 @@
 
 A single-screen business intelligence dashboard built with Streamlit and Plotly, analysing 13 months of vending machine transaction data across revenue, product performance, and customer loyalty.
 
-![Dashboard Preview](screenshots/dashboard.png)
+![Dashboard Preview](images/dashboard.png)
 
 ---
 
 ## Run it
 
-Double-click `run_dashboard.bat`, or view the [live deployment here](https://your-streamlit-url-here).
+Double-click `run_dashboard.bat`, or view the [live deployment here](https://chatdanai-s-coffee-sales-dashboard.streamlit.app/).
 
 ---
 
