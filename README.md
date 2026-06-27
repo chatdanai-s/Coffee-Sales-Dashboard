@@ -8,7 +8,7 @@ A single-screen business intelligence dashboard built with Streamlit and Plotly,
 
 ## Run it
 
-Double-click `run_dashboard.bat`, or view the [live deployment here](https://chatdanai-s-coffee-sales-dashboard.streamlit.app/).
+Double-click `run_dashboard.bat`, or view the [live deployment here](https://chatdanai-s-coffee-sales-dashboard.streamlit.app/) (in light mode).
 
 ---
 
