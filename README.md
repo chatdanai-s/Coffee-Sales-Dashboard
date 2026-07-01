@@ -2,7 +2,7 @@
 
 A single-screen business intelligence dashboard built with Streamlit and Plotly, analysing 13 months of vending machine transaction data across revenue, product performance, and customer loyalty.
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview](images/dashboard.jpg)
 
 ---
 
